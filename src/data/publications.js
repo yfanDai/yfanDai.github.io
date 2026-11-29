@@ -1,4 +1,4 @@
-// Paper metadata checked against https://scholar.google.com/citations?user=zU8iSjoAAAAJ&hl=en on 2026-09-26.
+// Publication list checked against Google Scholar on 2026-11-29; new entries verified against arXiv.
 import research_on_wm_img from "../assets/paper_image/research_on_WM.png";
 import openworldlib_img from "../assets/paper_image/openworldlib.png";
 import gamefactory_img from "../assets/paper_image/game.png";
@@ -12,6 +12,10 @@ import flux_opd_img from "../assets/paper_image/flux_opd.png";
 import human_cap_img from "../assets/paper_image/human_cap.png";
 import keyframe_compass_img from "../assets/paper_image/keyframe_compass.png";
 import kling_understanding_img from "../assets/paper_image/kling_understanding.png";
+import magpie_img from "../assets/paper_image/magpie.png";
+import omnimeld_img from "../assets/paper_image/omnimeld.png";
+import loupe_img from "../assets/paper_image/loupe.png";
+import gamefactory_motion_img from "../assets/paper_image/gamefactory_motion.png";
 
 export const MY_NAME = "Yifan Dai";
 
@@ -51,6 +55,127 @@ export const publications = [
         image: latentomni_img,
         thumbnail: latentomni_thumbnail,
         tags: ["Selected", "Multimodal Understanding", "Audio Video Understanding"],
+    },
+    {
+        id: "magpie",
+        title: "MAGPIE: Agentic Multi-Reference Image Generation via Executable Scene Construction",
+        abstract: "MAGPIE turns multi-reference image generation instructions into executable Blender scenes that can be inspected and refined before synthesis. A coding agent binds scene instances to references and checks geometry and rendered views, while a generator trained on MAGPIE-Instruct-3K combines the resulting visual plan with reference-specific appearances. The framework improves Qwen and FLUX on DreamOmni2 and SconeEval.",
+        authors: [
+            { name: "Yifan Dai", role: "first", link: "https://yfandai.github.io/" },
+            { name: "Daili Hua", role: "first" },
+            { name: "Bohan Zeng" },
+            { name: "Yuran Wang" },
+            { name: "Jialing Liu" },
+            { name: "Bozhou Li" },
+            { name: "Chengzhuo Tong" },
+            { name: "Yang Shi" },
+            { name: "Kai Zeng" },
+            { name: "Liu Yang" },
+            { name: "Xinyu Liu" },
+            { name: "Shujie Li" },
+            { name: "Yiyan Ji" },
+            { name: "Bingyin Mei" },
+            { name: "Yushuo Guan" },
+            { name: "Yuanxing Zhang" },
+            { name: "Fangcheng Fu", link: "https://ccchengff.github.io/" },
+            { name: "Wentao Zhang" },
+        ],
+        venues: [{ name: "arXiv 2026", type: "wip" }],
+        links: {
+            pdf: "https://arxiv.org/pdf/2611.32462",
+            arxiv: "https://arxiv.org/abs/2611.32462",
+        },
+        image: magpie_img,
+        tags: ["Selected", "Multimodal Generation", "Image Generation"],
+    },
+    {
+        id: "omnimeld",
+        title: "OmniMeld: Enhancing Audio-Visual Understanding via Multi-Teacher On-Policy Distillation",
+        abstract: "OmniMeld consolidates four domain-specialized audio-visual teachers into one student through on-policy distillation. It uses teacher prediction changes across audio-visual conditions to guide optimal-transport distribution matching, supported by the OmniMeld-20K dataset. The student improves over its base model across the evaluated audio-visual and general video understanding benchmarks.",
+        authors: [
+            { name: "Daili Hua", role: "first" },
+            { name: "Yifan Dai", role: "first", link: "https://yfandai.github.io/" },
+            { name: "Bohan Zeng" },
+            { name: "Yuran Wang" },
+            { name: "Zihao Wu" },
+            { name: "Chengzhuo Tong" },
+            { name: "Guoqing Jiang" },
+            { name: "Liwei Chen" },
+            { name: "Zhiheng Qin" },
+            { name: "Xuanping Li" },
+            { name: "Wentao Zhang" },
+        ],
+        venues: [{ name: "arXiv 2026", type: "wip" }],
+        links: {
+            pdf: "https://arxiv.org/pdf/2611.33861",
+            arxiv: "https://arxiv.org/abs/2611.33861",
+        },
+        image: omnimeld_img,
+        tags: ["Selected", "Multimodal Understanding", "Audio Video Understanding"],
+    },
+    {
+        id: "loupe",
+        title: "Loupe: Reinforcing Knowledge-Intensive Video Generation Agents",
+        abstract: "Loupe retrieves and verifies textual and visual evidence to plan knowledge-intensive videos. Its Rubric-Based Credit evaluates intermediate search and planning decisions, supporting supervised fine-tuning and reinforcement learning without rendering videos during RL. Search-VBench evaluates factual, visual, and temporal grounding across 150 prompts, with improvements demonstrated across three video generators.",
+        authors: [
+            { name: "Kai Zeng", role: "first" },
+            { name: "Ruichuan An", role: "first" },
+            { name: "Zhen Fang" },
+            { name: "Xi Fang" },
+            { name: "Han Lyu" },
+            { name: "Moran Li" },
+            { name: "Yingchen Yu" },
+            { name: "Yifan Dai", link: "https://yfandai.github.io/" },
+            { name: "Bohan Zeng" },
+            { name: "Quanqing Xu" },
+            { name: "Zhengzhou Zhu" },
+            { name: "Wentao Zhang" },
+        ],
+        venues: [{ name: "arXiv 2026", type: "wip" }],
+        links: {
+            pdf: "https://arxiv.org/pdf/2611.31895",
+            arxiv: "https://arxiv.org/abs/2611.31895",
+            web: "https://zengkaiya.github.io/Loupe/",
+        },
+        image: loupe_img,
+        tags: ["Multimodal Generation", "Video Generation"],
+    },
+    {
+        id: "gamefactory-motion",
+        title: "3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets",
+        abstract: "3AGameFactory-Motion studies instruction-driven rigging and animation for diverse 3D assets. It introduces DivDynBench across six morphology categories and an agentic framework that writes compact skeleton and motion programs, with deterministic rigging, kinematic solving, and geometric correction to improve reliability and fine-grained motion control.",
+        authors: [
+            { name: "Bohan Zeng" },
+            { name: "Kaixin Zhu" },
+            { name: "Yifan Yang" },
+            { name: "Dongge Yu" },
+            { name: "Zihao Wu" },
+            { name: "Yifan Dai", link: "https://yfandai.github.io/" },
+            { name: "Zhou Liu" },
+            { name: "Junbo Niu" },
+            { name: "Xiaochen Ma" },
+            { name: "Shiran Ge" },
+            { name: "Zimo Meng" },
+            { name: "Junzhu Liang" },
+            { name: "Huanyao Zhang" },
+            { name: "Jinhang Liu" },
+            { name: "Tianqi Xiao" },
+            { name: "Jinhao Zhang" },
+            { name: "Tianyi Bai" },
+            { name: "Zhixiong Zeng" },
+            { name: "Penghao Zhao" },
+            { name: "Yuanbo Peng" },
+            { name: "Key Zhang" },
+            { name: "Wentao Zhang" },
+        ],
+        venues: [{ name: "arXiv 2026", type: "wip" }],
+        links: {
+            pdf: "https://arxiv.org/pdf/2611.30013",
+            arxiv: "https://arxiv.org/abs/2611.30013",
+            github: "https://github.com/OpenDCAI/GameFactory-3A",
+        },
+        image: gamefactory_motion_img,
+        tags: ["Multimodal Generation", "3D Motion Generation"],
     },
     {
         id: "human-centric-captioning",
